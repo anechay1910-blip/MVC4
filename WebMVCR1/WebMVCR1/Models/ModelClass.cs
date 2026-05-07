@@ -1,0 +1,14 @@
+﻿using System;
+
+namespace WebMVCR1.Models
+{
+    public class ModelClass
+    {
+        public static string ModelHello()
+        {
+            int hour = DateTime.Now.Hour;
+
+            return hour < 12 ? "Доброе утро" : "Добрый день";
+        }
+    }
+}

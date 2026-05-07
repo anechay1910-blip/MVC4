@@ -1,0 +1,27 @@
+﻿@model WebMVCR1.Models.Person
+
+<h4>Person</h4>
+
+<div>
+    
+    @using (Html.BeginForm())
+    {
+        <table>
+            <tr>
+                <td>Введите имя:</td>
+                <td>@Html.TextBox("FirstName")</td>
+            </tr>
+
+            <tr>
+                <td>Введите фамилию:</td>
+                <td>@Html.TextBoxFor(x => x.LastName)</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="submit" value="Отправить" />
+                </td>
+            </tr>
+        </table>
+    }
+</div>

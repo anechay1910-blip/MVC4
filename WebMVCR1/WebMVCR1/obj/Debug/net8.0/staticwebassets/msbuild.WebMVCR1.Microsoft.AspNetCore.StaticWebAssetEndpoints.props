@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/WebMVCR1/Content/site.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Content\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"346"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 04 May 2026 11:14:43 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/WebMVCR1/Content/site.wb8ls24wa5.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Content\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"wb8ls24wa5"},{"Name":"integrity","Value":"sha256-bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk="},{"Name":"label","Value":"_content/WebMVCR1/Content/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"346"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 04 May 2026 11:14:43 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

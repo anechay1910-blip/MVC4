@@ -1,0 +1,18 @@
+﻿@model WebMVCR1.Models.PersonRepository
+
+
+<div>
+   
+    <h3>Список участников</h3>
+
+    <p>Персон всего @Model.NumberOfPerson</p>
+
+    <ul>
+        @foreach (WebMVCR1.Models.Person c in Model.GetAllResponses)
+        {
+        <li>@c.FirstName @c.LastName</li>
+        }
+    </ul>
+
+    <p>@Html.ActionLink("На главную", "Index")</p>
+</div>

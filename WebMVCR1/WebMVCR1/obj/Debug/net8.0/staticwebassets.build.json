@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "s2lmw2a+2xPH68hPL/JUoqcg8buxosLghfK3QMuSl7U=",
+  "Source": "WebMVCR1",
+  "BasePath": "_content/WebMVCR1",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "WebMVCR1\\wwwroot",
+      "Source": "WebMVCR1",
+      "ContentRoot": "C:\\Users\\naa5\\Desktop\\лабы C#\\ASP\\MVC4\\MVC4\\WebMVCR1\\WebMVCR1\\wwwroot\\",
+      "BasePath": "_content/WebMVCR1",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\naa5\\Desktop\\лабы C#\\ASP\\MVC4\\MVC4\\WebMVCR1\\WebMVCR1\\wwwroot\\Content\\site.css",
+      "SourceId": "WebMVCR1",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\naa5\\Desktop\\лабы C#\\ASP\\MVC4\\MVC4\\WebMVCR1\\WebMVCR1\\wwwroot\\",
+      "BasePath": "_content/WebMVCR1",
+      "RelativePath": "Content/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "wb8ls24wa5",
+      "Integrity": "bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Content\\site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Content/site.css",
+      "AssetFile": "C:\\Users\\naa5\\Desktop\\лабы C#\\ASP\\MVC4\\MVC4\\WebMVCR1\\WebMVCR1\\wwwroot\\Content\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "346"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 May 2026 11:14:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk="
+        }
+      ]
+    },
+    {
+      "Route": "Content/site.wb8ls24wa5.css",
+      "AssetFile": "C:\\Users\\naa5\\Desktop\\лабы C#\\ASP\\MVC4\\MVC4\\WebMVCR1\\WebMVCR1\\wwwroot\\Content\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "346"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 May 2026 11:14:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wb8ls24wa5"
+        },
+        {
+          "Name": "label",
+          "Value": "Content/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk="
+        }
+      ]
+    }
+  ]
+}

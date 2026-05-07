@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "Content/site.css",
+      "AssetFile": "Content/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "346"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 May 2026 11:14:43 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk="
+        }
+      ]
+    },
+    {
+      "Route": "Content/site.wb8ls24wa5.css",
+      "AssetFile": "Content/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "346"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 May 2026 11:14:43 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wb8ls24wa5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bEE0cNa/oY4fqjVbiYUU9b1zB2l8iJOHMl5ygNMi7xk="
+        },
+        {
+          "Name": "label",
+          "Value": "Content/site.css"
+        }
+      ]
+    }
+  ]
+}
